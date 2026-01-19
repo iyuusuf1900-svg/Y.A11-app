@@ -1,0 +1,8 @@
+
+{
+  "name": "yraza3 Personal OS",
+  "description": "Premium productivity suite with Cristiano Ronaldo theme and AI integration.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

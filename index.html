@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>yraza3 | SIUUU Edition</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Outfit', sans-serif;
+      background-color: #020617;
+      /* High-quality Cristiano Ronaldo Background - Optimized for visibility */
+      background-image: 
+        linear-gradient(rgba(2, 6, 23, 0.3), rgba(2, 6, 23, 0.85)), 
+        url('https://images7.alphacoders.com/131/1310634.jpeg');
+      background-size: cover;
+      background-position: center 15%;
+      background-attachment: fixed;
+      background-repeat: no-repeat;
+      color: #f8fafc;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+    ::-webkit-scrollbar {
+      width: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: rgba(15, 23, 42, 0.3);
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(168, 85, 247, 0.5);
+      border-radius: 10px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #a855f7;
+    }
+    .brand-gradient {
+      background: linear-gradient(135deg, #a855f7 0%, #3b82f6 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    /* Enhanced glassmorphism for better visibility over the image */
+    .glass-panel {
+      background: rgba(15, 23, 42, 0.8);
+      backdrop-filter: blur(24px);
+      -webkit-backdrop-filter: blur(24px);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      box-shadow: 0 20px 50px 0 rgba(0, 0, 0, 0.7);
+    }
+    .glass-nav {
+      background: rgba(2, 6, 23, 0.9);
+      backdrop-filter: blur(30px);
+      -webkit-backdrop-filter: blur(30px);
+      border-right: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    @keyframes siuuu {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.08); filter: brightness(1.3); }
+      100% { transform: scale(1); }
+    }
+    .hover-siuu:hover {
+      animation: siuuu 0.4s ease-in-out;
+    }
+    /* Subtle glow for CR7 presence */
+    .hero-glow {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: radial-gradient(circle at 50% 30%, rgba(168, 85, 247, 0.1) 0%, transparent 80%);
+      pointer-events: none;
+      z-index: -1;
+    }
+    /* User Signature Watermark - More prominent and stylized */
+    .background-signature {
+      position: fixed;
+      bottom: 5%;
+      right: 5%;
+      font-size: 12rem;
+      font-weight: 900;
+      opacity: 0.18;
+      background: linear-gradient(135deg, #ffffff 0%, #a855f7 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      pointer-events: none;
+      z-index: 0; /* Placed above the background but below main content */
+      font-style: italic;
+      letter-spacing: -0.08em;
+      user-select: none;
+      text-transform: uppercase;
+      filter: drop-shadow(0 0 20px rgba(168, 85, 247, 0.3));
+    }
+    @media (max-width: 768px) {
+      .background-signature {
+        font-size: 5rem;
+        bottom: 12%;
+        right: 2%;
+      }
+    }
+  </style>
+<script type="importmap">
+{
+  "imports": {
+    "recharts": "https://esm.sh/recharts@^3.6.0",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.37.0",
+    "react-router-dom": "https://esm.sh/react-router-dom@^7.12.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body>
+  <div class="hero-glow"></div>
+  <div class="background-signature">Y.A11</div>
+  <div id="root" style="position: relative; z-index: 10;"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
